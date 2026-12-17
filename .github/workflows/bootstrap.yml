@@ -35,6 +35,7 @@ jobs:
             > pnpm-workspace.yaml
       - run: pnpm install --frozen-lockfile
       - run: pnpm test
+      - run: node --test tests/static-download.test.cjs
       - name: Verify the static Pages entry point
         run: test -s site/index.html
       - uses: actions/upload-artifact@v4
